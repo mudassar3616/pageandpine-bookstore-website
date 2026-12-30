@@ -1,0 +1,10 @@
+:root{--ink:#22301f;--accent:#b5651d;--bg:#faf7f0}*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;color:var(--ink);background:var(--bg)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 5%;background:#fff;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.logo{font-weight:800;font-size:24px;color:var(--ink);text-decoration:none}.logo span{color:var(--accent)}nav a{margin-left:18px;color:var(--ink);text-decoration:none;font-weight:700}
+.hero{padding:60px 5%;background:linear-gradient(120deg,#2e4630,#476b4c);color:#fff}.hero h1{font-size:clamp(30px,6vw,52px);margin:8px 0}.tag{color:#f2c078;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+.wrap{padding:44px 5%}.alt{background:#fff}.controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.controls input,.controls select{padding:11px;border:1px solid #cfd4c6;border-radius:8px;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e4e0d2;border-radius:14px;padding:20px}.cover{height:110px;border-radius:10px;display:grid;place-items:center;font-size:40px;background:#eef2e4}
+.price{font-weight:800;font-size:20px}.btn{background:var(--accent);color:#fff;padding:11px 20px;border:0;border-radius:8px;font-weight:800;cursor:pointer}
+#cartItems li{margin:8px 0}.total{font-size:20px}footer{padding:24px 5%;text-align:center;color:#66705f}
